@@ -11,8 +11,8 @@ public class BannerServiceImpl {
 	}
 
 	public void register() {
-		postgresqlService.connect();
-		postgresqlService.save();
-		postgresqlService.disconnect();
+		dbConnector.connect();
+		dbConnector.save();
+		dbConnector.disconnect();
 	}
 }

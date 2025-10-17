@@ -18,5 +18,10 @@ public class PSAMain {
 
 		// MemberService과 같은 서비스 에서는 MysqlServiceImpl을 쓰고있음
 		// postgre로 바꿔야함
+
+		// 사용할 일은 너무나도 많음
+		// @Transactional => 어떤DB를 쓰던 트랜잭션을 보장해주는 어노테이션
+		// @Cacheable => 어떤 캐시를 쓰던 캐시를 보장해주는 어노테이션
+		// mailSender => JavaMailSenderImpl, AwsSesMailSenderImpl
 	}
 }
